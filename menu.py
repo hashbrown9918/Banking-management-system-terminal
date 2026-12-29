@@ -16,7 +16,6 @@ def main():
             
         elif choice==2:
             deposit.deposit()
-            pass
         elif choice==3:
             #withdraw()
             pass

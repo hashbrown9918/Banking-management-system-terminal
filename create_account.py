@@ -1,3 +1,5 @@
+import deposit
+import withdraw
 data={}
 acc_no=1001
 def create_account():
@@ -14,8 +16,9 @@ def create_account():
                     print("invalid contact number")
                 else:
                     data[acc_no]={"name":name,"age":age,"contact_id":contact_id,"balance":0}
-                    acc_no=acc_no+1
+                    
                     print("Your account has been created successfully")
-                    print(data)
+                    print(data[acc_no])
+                    acc_no=acc_no+1
     except ValueError:
         print("invalid input")
