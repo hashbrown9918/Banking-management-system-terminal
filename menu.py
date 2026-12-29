@@ -1,5 +1,6 @@
 import create_account 
 import deposit
+import withdraw
 
 def main():
     while True:
@@ -17,8 +18,8 @@ def main():
         elif choice==2:
             deposit.deposit()
         elif choice==3:
-            #withdraw()
-            pass
+            withdraw.withdraw()
+            
         elif choice==4:
             #check_balance
             pass

@@ -16,9 +16,8 @@ def create_account():
                     print("invalid contact number")
                 else:
                     data[acc_no]={"name":name,"age":age,"contact_id":contact_id,"balance":0}
-                    
                     print("Your account has been created successfully")
-                    print(data[acc_no])
+                    print(f"[{acc_no}:{data[acc_no]}]")
                     acc_no=acc_no+1
     except ValueError:
         print("invalid input")
