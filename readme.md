@@ -1,0 +1,1 @@
+This is a project "about Banking management" system where i used my learning in python to make a basic BMS mini project for terminal 
